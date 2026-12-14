@@ -2,8 +2,6 @@
 
 Merge PDFs from several folders by matching file names. If `invoice-042.pdf` exists in both `january/` and `january-signed/`, you get one `invoice-042.pdf` that contains the pages of both. Everything runs in your browser and no file is uploaded anywhere.
 
-[Quick start](#quick-start) · [How it works](#how-it-works) · [Docker](#docker) · [MIT license](LICENSE)
-
 ## How it works
 
 1. **Add folders.** Pick two or more folders. The PDFs at the top level of each folder are read. Subfolders are ignored.
@@ -52,3 +50,7 @@ src/lib/download.ts      ZIP and folder output
 ## Built with
 
 Next.js 16, React 19, TypeScript, Tailwind CSS 4, pdf-lib, PDF.js and JSZip.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
