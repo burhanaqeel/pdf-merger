@@ -2,6 +2,10 @@
 
 Merge PDFs from several folders by matching file names. If `invoice-042.pdf` exists in both `january/` and `january-signed/`, you get one `invoice-042.pdf` that contains the pages of both. Everything runs in your browser and no file is uploaded anywhere.
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat)](LICENSE)
+
+![Review screen showing invoice-041, 042 and 043 each matched across the january and january-signed folders](docs/images/matches.png)
+
 ## How it works
 
 1. **Add folders.** Pick two or more folders. The PDFs at the top level of each folder are read. Subfolders are ignored.
@@ -10,6 +14,13 @@ Merge PDFs from several folders by matching file names. If `invoice-042.pdf` exi
 4. **Download.** The merged files are built with pdf-lib. In browsers that support the File System Access API, they are saved straight into a folder you choose. Otherwise you get a ZIP file.
 
 Folder picking works best in Chromium browsers such as Chrome and Edge.
+
+<details>
+<summary>See the page arrangement step</summary>
+
+![Page editor with a tab for each merged file and page thumbnails that can be moved or removed](docs/images/pages.png)
+
+</details>
 
 ## Quick start
 
