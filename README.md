@@ -2,6 +2,8 @@
 
 Merge PDFs from several folders by matching file names. If `invoice-042.pdf` exists in both `january/` and `january-signed/`, you get one `invoice-042.pdf` that contains the pages of both. Everything runs in your browser and no file is uploaded anywhere.
 
+**[Try the live demo](https://burhanaqeel.github.io/pdf-merger/)**
+
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat)](LICENSE) [![Build](https://github.com/burhanaqeel/pdf-merger/actions/workflows/build.yml/badge.svg)](https://github.com/burhanaqeel/pdf-merger/actions/workflows/build.yml)
 
 ![Review screen showing invoice-041, 042 and 043 each matched across the january and january-signed folders](docs/images/matches.png)
